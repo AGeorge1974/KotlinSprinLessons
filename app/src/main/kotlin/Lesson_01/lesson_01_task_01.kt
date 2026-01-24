@@ -12,6 +12,9 @@ package org.example.app.Lesson_01
 //Названия переменных должны состоять из нескольких слов. Тип переменных указывать принудительно.
 
 fun main() {
-    var countOrder: Int
+    var countOrder: Int = 75
     val thankText: String = "Благодарим за покупку"
+    println("Количество заказов")
+    println(countOrder)
+    println(thankText)
 }
