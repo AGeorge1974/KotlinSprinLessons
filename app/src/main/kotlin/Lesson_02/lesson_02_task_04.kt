@@ -12,6 +12,6 @@ fun main() {
     baffIron = iron / 100 * baff
 
     println("бонус кристаллической руды $baffCrystal")
-    println("бонус железной руды $baffIron")
+    println("бонус железной  руды $baffIron")
 
 }
