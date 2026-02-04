@@ -11,5 +11,5 @@ fun main() {
     var average: Double
 
     average = (otmetka1 + otmetka2 + otmetka3 + otmetka4) / count
-    println(average)
+    println( average )
 }
